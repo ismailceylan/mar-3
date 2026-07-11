@@ -5,5 +5,6 @@ export { default as countSide } from "./count-side";
 export { default as trimCustom } from "./trim-custom";
 export { default as escapeRegex } from "./escape-regex";
 export { default as camelToDash } from "./camel-to-dash";
+export { default as truncateWords } from "./truncate-words";
 export { default as encodeSubscript } from "./encode-subscript";
 export { default as encodeSuperscript } from "./encode-superscript";
